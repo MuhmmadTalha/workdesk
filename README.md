@@ -7,9 +7,11 @@
 
 Next.js 15 + Supabase app with admin and employee dashboards: employees, tasks, attendance (check-in/out), performance ratings and private notes.
 
+**Live demo:** <https://workdesk-pi.vercel.app/>
+
 ## Try the demo
 
-On the sign-in page, click **Demo admin** or **Demo employee**. You don't need an account.
+Open the [live demo](https://workdesk-pi.vercel.app/) and, under "or try the demo" on the sign-in page, click **As admin** or **As employee**. You don't need an account.
 
 - The demo runs on sample data stored in your browser's `localStorage`. Nothing is sent to the database.
 - Try it like this: as admin, create a task and assign it to **Sam Rivera**. Click **View as Employee** in the yellow banner and you'll see the task and its notification. Mark it done, switch back, and the admin gets a "completed" notification.
