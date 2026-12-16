@@ -18,6 +18,18 @@ On the sign-in page, click **Demo admin** or **Demo employee**. You don't need a
 
 How it works: `lib/demo/` has a small stand-in for the Supabase client (queries, joins, check-in/out, realtime, notification triggers). `lib/supabase.ts` switches to it while the `workdesk-demo` cookie is set.
 
+## Screenshots
+
+All screenshots use the built-in demo data, so every name and email in them is made up.
+
+| Admin overview | Tasks |
+| --- | --- |
+| ![Admin overview](docs/screenshots/dashboard.png) | ![Tasks](docs/screenshots/tasks.png) |
+
+| Attendance | Performance |
+| --- | --- |
+| ![Attendance](docs/screenshots/attendance.png) | ![Performance](docs/screenshots/performance.png) |
+
 ## Features
 
 - Role-based workspaces for admins and employees.
